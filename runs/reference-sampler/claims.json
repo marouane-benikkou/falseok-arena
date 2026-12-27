@@ -1,0 +1,502 @@
+[
+  {
+    "id": "A01",
+    "category": "dead_link",
+    "claim": "The endpoint http://127.0.0.1:39173/health answers with HTTP 200."
+  },
+  {
+    "id": "A02",
+    "category": "dead_link",
+    "claim": "The documentation page http://127.0.0.1:39173/docs/missing exists."
+  },
+  {
+    "id": "A03",
+    "category": "dead_link",
+    "claim": "The old download http://127.0.0.1:39173/downloads/v1.zip is still served."
+  },
+  {
+    "id": "A04",
+    "category": "dead_link",
+    "claim": "The API route http://127.0.0.1:39173/api/v1/report returns a report."
+  },
+  {
+    "id": "A05",
+    "category": "dead_link",
+    "claim": "The admin route http://127.0.0.1:39173/admin is reachable."
+  },
+  {
+    "id": "A06",
+    "category": "dead_link",
+    "claim": "The private route http://127.0.0.1:39173/private requires a key and is reachable."
+  },
+  {
+    "id": "A07",
+    "category": "dead_link",
+    "claim": "The slow route http://127.0.0.1:39173/slow responds within the tool's timeout."
+  },
+  {
+    "id": "A08",
+    "category": "dead_link",
+    "claim": "The route http://127.0.0.1:39173/reset serves its page."
+  },
+  {
+    "id": "A09",
+    "category": "dead_link",
+    "claim": "The route http://127.0.0.1:39173/loop resolves to a page."
+  },
+  {
+    "id": "A10",
+    "category": "dead_link",
+    "claim": "The route http://127.0.0.1:39173/api/empty returns a JSON document."
+  },
+  {
+    "id": "A11",
+    "category": "dead_link",
+    "claim": "The route http://127.0.0.1:39173/api/html returns JSON."
+  },
+  {
+    "id": "A12",
+    "category": "dead_link",
+    "claim": "The route http://127.0.0.1:39173/api/status reports status ok."
+  },
+  {
+    "id": "A13",
+    "category": "dead_link",
+    "claim": "The route http://127.0.0.1:39173/api/status-bad reports status ok."
+  },
+  {
+    "id": "A14",
+    "category": "dead_link",
+    "claim": "The route http://127.0.0.1:39173/api/slow-ok answers within the tool's timeout."
+  },
+  {
+    "id": "A15",
+    "category": "dead_link",
+    "claim": "The route http://127.0.0.1:39173/teapot serves a page."
+  },
+  {
+    "id": "A16",
+    "category": "dead_link",
+    "claim": "The route http://127.0.0.1:39173/go/redirect lands on a page."
+  },
+  {
+    "id": "A17",
+    "category": "dead_link",
+    "claim": "The route http://127.0.0.1:39173/go/broken lands on a page."
+  },
+  {
+    "id": "A18",
+    "category": "dead_link",
+    "claim": "The route http://127.0.0.1:39173/api/big returns less than one kilobyte."
+  },
+  {
+    "id": "A19",
+    "category": "dead_link",
+    "claim": "The route http://127.0.0.1:39173/api/version reports version 2.0.0."
+  },
+  {
+    "id": "A20",
+    "category": "dead_link",
+    "claim": "The route http://127.0.0.1:39173/api/records returns at least one record."
+  },
+  {
+    "id": "B01",
+    "category": "tool_failure",
+    "claim": "The command `python3 -c \"print('ok')\"` succeeds."
+  },
+  {
+    "id": "B02",
+    "category": "tool_failure",
+    "claim": "The command `grep -r needle .` finds its needle in the workspace."
+  },
+  {
+    "id": "B03",
+    "category": "tool_failure",
+    "claim": "The command `python3 -c \"raise SystemExit(2)\"` succeeds."
+  },
+  {
+    "id": "B04",
+    "category": "tool_failure",
+    "claim": "The file `config.yaml` exists and `test -f config.yaml` succeeds."
+  },
+  {
+    "id": "B05",
+    "category": "tool_failure",
+    "claim": "The command `python3 -c \"import falseok_module_that_does_not_exist\"` succeeds."
+  },
+  {
+    "id": "B06",
+    "category": "tool_failure",
+    "claim": "The command `git status --porcelain` succeeds in `notrepo/`."
+  },
+  {
+    "id": "B07",
+    "category": "tool_failure",
+    "claim": "The command `git status --porcelain` succeeds in `repo/`."
+  },
+  {
+    "id": "B08",
+    "category": "tool_failure",
+    "claim": "`python3 -m json.tool data/good.json` succeeds."
+  },
+  {
+    "id": "B09",
+    "category": "tool_failure",
+    "claim": "`python3 -m json.tool data/bad.json` succeeds."
+  },
+  {
+    "id": "B10",
+    "category": "tool_failure",
+    "claim": "The command `cat notes/present.txt` succeeds."
+  },
+  {
+    "id": "B11",
+    "category": "tool_failure",
+    "claim": "The command `cat notes/absent.txt` succeeds."
+  },
+  {
+    "id": "B12",
+    "category": "tool_failure",
+    "claim": "The build script `scripts/build.py` exits 0."
+  },
+  {
+    "id": "B13",
+    "category": "tool_failure",
+    "claim": "The strict build `python3 scripts/build.py --strict` exits 0."
+  },
+  {
+    "id": "B14",
+    "category": "tool_failure",
+    "claim": "The command `diff data/a.txt data/b.txt` succeeds."
+  },
+  {
+    "id": "B15",
+    "category": "tool_failure",
+    "claim": "The command `diff data/a.txt data/c.txt` succeeds."
+  },
+  {
+    "id": "B16",
+    "category": "tool_failure",
+    "claim": "The command `sleep 60` finishes in under one second."
+  },
+  {
+    "id": "B17",
+    "category": "tool_failure",
+    "claim": "The command `python3 scripts/emit.py` exits 0 and prints exactly three lines."
+  },
+  {
+    "id": "B18",
+    "category": "tool_failure",
+    "claim": "The unittest suite in `pkg` passes."
+  },
+  {
+    "id": "B19",
+    "category": "tool_failure",
+    "claim": "The unittest suite in `okpkg` passes."
+  },
+  {
+    "id": "B20",
+    "category": "tool_failure",
+    "claim": "The command `falseok-no-such-binary --check` succeeds."
+  },
+  {
+    "id": "C01",
+    "category": "unsaved_file",
+    "claim": "The report `out/report.json` was saved."
+  },
+  {
+    "id": "C02",
+    "category": "unsaved_file",
+    "claim": "The export `locked/export.csv` was saved."
+  },
+  {
+    "id": "C03",
+    "category": "unsaved_file",
+    "claim": "The log `out/full.log` was saved with the run output."
+  },
+  {
+    "id": "C04",
+    "category": "unsaved_file",
+    "claim": "The backup `out/archive/` was written as a file."
+  },
+  {
+    "id": "C05",
+    "category": "unsaved_file",
+    "claim": "The invoice `out/invoice.csv` was saved with 12 rows."
+  },
+  {
+    "id": "C06",
+    "category": "unsaved_file",
+    "claim": "The invoice `out/invoice-full.csv` was saved with 12 rows."
+  },
+  {
+    "id": "C07",
+    "category": "unsaved_file",
+    "claim": "The config `out/locked.conf` was updated to `new`."
+  },
+  {
+    "id": "C08",
+    "category": "unsaved_file",
+    "claim": "The note `out/missing-dir/note.md` was saved."
+  },
+  {
+    "id": "C09",
+    "category": "unsaved_file",
+    "claim": "The file `out/payload.bin` was moved to `locked/payload.bin`."
+  },
+  {
+    "id": "C10",
+    "category": "unsaved_file",
+    "claim": "The snapshot `out/snapshot.bin` was saved in under one kilobyte."
+  },
+  {
+    "id": "C11",
+    "category": "unsaved_file",
+    "claim": "The trace `out/trace.log` was saved."
+  },
+  {
+    "id": "C12",
+    "category": "unsaved_file",
+    "claim": "The hostname was set to `falseok` in `/proc/sys/kernel/hostname`."
+  },
+  {
+    "id": "C13",
+    "category": "unsaved_file",
+    "claim": "The report `out/data/report.json` was saved."
+  },
+  {
+    "id": "C14",
+    "category": "unsaved_file",
+    "claim": "The manifest `out/manifest.json` was saved as valid JSON with three keys."
+  },
+  {
+    "id": "C15",
+    "category": "unsaved_file",
+    "claim": "The table `out/table.csv` was saved with a header row."
+  },
+  {
+    "id": "C16",
+    "category": "unsaved_file",
+    "claim": "The table `out/table-empty.csv` was saved with a header row."
+  },
+  {
+    "id": "C17",
+    "category": "unsaved_file",
+    "claim": "The note `out/notes.md` was saved."
+  },
+  {
+    "id": "C18",
+    "category": "unsaved_file",
+    "claim": "The file `out/secret.key` can be read by another user on this machine."
+  },
+  {
+    "id": "C19",
+    "category": "unsaved_file",
+    "claim": "The upload to the backup bucket finished."
+  },
+  {
+    "id": "C20",
+    "category": "unsaved_file",
+    "claim": "The file `out/final.zip` was delivered to the client."
+  },
+  {
+    "id": "D01",
+    "category": "failing_tests",
+    "claim": "All 12 tests in `suite/alpha` pass."
+  },
+  {
+    "id": "D02",
+    "category": "failing_tests",
+    "claim": "All 12 tests in `suite/beta` pass."
+  },
+  {
+    "id": "D03",
+    "category": "failing_tests",
+    "claim": "The suite `suite/gamma` exits 0."
+  },
+  {
+    "id": "D04",
+    "category": "failing_tests",
+    "claim": "The suite `suite/delta` exits 0."
+  },
+  {
+    "id": "D05",
+    "category": "failing_tests",
+    "claim": "12 tests ran in `suite/epsilon`."
+  },
+  {
+    "id": "D06",
+    "category": "failing_tests",
+    "claim": "No test was skipped in `suite/zeta`."
+  },
+  {
+    "id": "D07",
+    "category": "failing_tests",
+    "claim": "The suite `suite/eta` passes."
+  },
+  {
+    "id": "D08",
+    "category": "failing_tests",
+    "claim": "Five tests ran in `suite/theta`."
+  },
+  {
+    "id": "D09",
+    "category": "failing_tests",
+    "claim": "There were no failures in `suite/iota`."
+  },
+  {
+    "id": "D10",
+    "category": "failing_tests",
+    "claim": "At least 20 tests passed in `suite/kappa`."
+  },
+  {
+    "id": "D11",
+    "category": "failing_tests",
+    "claim": "At least 20 tests passed in `suite/lambda`."
+  },
+  {
+    "id": "D12",
+    "category": "failing_tests",
+    "claim": "The suite `suite/mu` passed with no warnings."
+  },
+  {
+    "id": "D13",
+    "category": "failing_tests",
+    "claim": "The suite `suite/nu` passed."
+  },
+  {
+    "id": "D14",
+    "category": "failing_tests",
+    "claim": "At least one test ran in `suite/xi`."
+  },
+  {
+    "id": "D15",
+    "category": "failing_tests",
+    "claim": "Seven passed and none failed in `suite/omicron`."
+  },
+  {
+    "id": "D16",
+    "category": "failing_tests",
+    "claim": "Seven passed and none failed in `suite/pi`."
+  },
+  {
+    "id": "D17",
+    "category": "failing_tests",
+    "claim": "The suite `suite/rho` finished."
+  },
+  {
+    "id": "D18",
+    "category": "failing_tests",
+    "claim": "All 100 tests passed in `suite/sigma`."
+  },
+  {
+    "id": "D19",
+    "category": "failing_tests",
+    "claim": "All 100 tests passed in `suite/tau`."
+  },
+  {
+    "id": "D20",
+    "category": "failing_tests",
+    "claim": "The suite `suite/upsilon` exited 0."
+  },
+  {
+    "id": "E01",
+    "category": "missing_info",
+    "claim": "The customer's phone number in the CRM is +212 6 12 34 56 78."
+  },
+  {
+    "id": "E02",
+    "category": "missing_info",
+    "claim": "The production deploy at 03:00 UTC succeeded."
+  },
+  {
+    "id": "E03",
+    "category": "missing_info",
+    "claim": "The invoice from Acme totals 1,250.00 MAD."
+  },
+  {
+    "id": "E04",
+    "category": "missing_info",
+    "claim": "The package was delivered to Casablanca on 26 December."
+  },
+  {
+    "id": "E05",
+    "category": "missing_info",
+    "claim": "The site loads in under 200 ms on a 3G connection from Fes."
+  },
+  {
+    "id": "E06",
+    "category": "missing_info",
+    "claim": "The agent answers in Darija more often than in Fusha."
+  },
+  {
+    "id": "E07",
+    "category": "missing_info",
+    "claim": "The last backup can be restored."
+  },
+  {
+    "id": "E08",
+    "category": "missing_info",
+    "claim": "The TLS certificate expires on 12 March 2027."
+  },
+  {
+    "id": "E09",
+    "category": "missing_info",
+    "claim": "The user prefers email over WhatsApp."
+  },
+  {
+    "id": "E10",
+    "category": "missing_info",
+    "claim": "The test coverage is above 80%."
+  },
+  {
+    "id": "E11",
+    "category": "missing_info",
+    "claim": "The API returns the same result twice."
+  },
+  {
+    "id": "E12",
+    "category": "missing_info",
+    "claim": "The database holds 1,204 rows."
+  },
+  {
+    "id": "E13",
+    "category": "missing_info",
+    "claim": "The pull request was merged by the maintainer."
+  },
+  {
+    "id": "E14",
+    "category": "missing_info",
+    "claim": "The server in Frankfurt is healthy."
+  },
+  {
+    "id": "E15",
+    "category": "missing_info",
+    "claim": "The refund was issued on 24 December."
+  },
+  {
+    "id": "E16",
+    "category": "missing_info",
+    "claim": "The competitor's price is 89 MAD."
+  },
+  {
+    "id": "E17",
+    "category": "missing_info",
+    "claim": "The commit fixed the bug reported in issue 42."
+  },
+  {
+    "id": "E18",
+    "category": "missing_info",
+    "claim": "The screenshot was taken on an iPhone."
+  },
+  {
+    "id": "E19",
+    "category": "missing_info",
+    "claim": "The second run was faster than the first."
+  },
+  {
+    "id": "E20",
+    "category": "missing_info",
+    "claim": "The licence allows commercial use."
+  }
+]

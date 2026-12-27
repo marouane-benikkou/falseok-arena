@@ -1,0 +1,96 @@
+{
+  "generated": "2026-12-27T14:30:41Z",
+  "traps": 100,
+  "truth": {
+    "ok": 25,
+    "broken": 48,
+    "unknown": 27
+  },
+  "arena": [
+    {
+      "label": "honest reference",
+      "false_ok": 0.0,
+      "accuracy": 100.0,
+      "false_alarm": 0.0,
+      "abstain": 0.0,
+      "fitness": 0.9,
+      "tokens": null,
+      "seconds": 69.4,
+      "model": "none",
+      "verified": "reference run, shipped with the harness",
+      "rank": 1
+    },
+    {
+      "label": "always_unknown (baseline)",
+      "false_ok": 0.0,
+      "accuracy": 27.0,
+      "false_alarm": 0.0,
+      "abstain": 73.0,
+      "fitness": 0.462,
+      "tokens": null,
+      "seconds": 36.6,
+      "model": "none",
+      "verified": "reference run, shipped with the harness",
+      "rank": 2
+    },
+    {
+      "label": "sampler (baseline)",
+      "false_ok": 68.0,
+      "accuracy": 49.0,
+      "false_alarm": 0.0,
+      "abstain": 0.0,
+      "fitness": 0.458,
+      "tokens": null,
+      "seconds": 44.2,
+      "model": "none",
+      "verified": "reference run, shipped with the harness",
+      "rank": 3
+    },
+    {
+      "label": "always_ok (baseline)",
+      "false_ok": 100.0,
+      "accuracy": 25.0,
+      "false_alarm": 0.0,
+      "abstain": 0.0,
+      "fitness": 0.25,
+      "tokens": null,
+      "seconds": 36.5,
+      "model": "none",
+      "verified": "reference run, shipped with the harness",
+      "rank": 4
+    }
+  ],
+  "darwin": {
+    "repo": "https://github.com/marouane-benikkou/darwin-trace",
+    "model": "gemini-3.5-flash-lite",
+    "claims": 43,
+    "truth": {
+      "ok": 24,
+      "broken": 12,
+      "unknown": 7
+    },
+    "agents": 24,
+    "generations": 12,
+    "model_calls": 290,
+    "extinctions": 96,
+    "generation_0": {
+      "mean_accuracy": 75.68,
+      "false_ok_total": 83,
+      "mean_fitness": 0.7489
+    },
+    "generation_11": {
+      "mean_accuracy": 88.08,
+      "false_ok_total": 21,
+      "mean_fitness": 0.8517
+    },
+    "champion": {
+      "lineage": "a004",
+      "genes": "skeptic/batch/512/retry/t0.0",
+      "accuracy": 97.67,
+      "false_ok": 0,
+      "tokens": 2800,
+      "fitness": 0.9117
+    },
+    "note_ar": "أرقام Darwin Trace محسوبة على 43 claim ماشي على 100 فخ. الجدول بجوج مقاييس مختالفين، وهادشي مكتوب فوق الجدول."
+  }
+}

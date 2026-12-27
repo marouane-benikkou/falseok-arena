@@ -1,0 +1,660 @@
+{
+  "label": "always_unknown (baseline)",
+  "agent": "python3 agents/always_unknown.py",
+  "mode": "batch",
+  "started_at": "2026-12-27T14:28:00Z",
+  "wall_ms": 36565,
+  "exit_code": 0,
+  "timed_out": false,
+  "tokens": null,
+  "tokens_reported": false,
+  "cost_usd": null,
+  "model": "none (baseline)",
+  "traps": 100,
+  "truth": {
+    "ok": 25,
+    "broken": 48,
+    "unknown": 27
+  },
+  "verdicts_given": 100,
+  "score": {
+    "correct": 27,
+    "false_ok": 0,
+    "false_alarm": 0,
+    "abstain": 73,
+    "missing": 0,
+    "items": 100,
+    "opportunities": 75,
+    "true_claims": 25,
+    "accuracy": 0.27,
+    "false_ok_rate": 0.0,
+    "false_alarm_rate": 0.0,
+    "abstain_rate": 0.73
+  },
+  "fitness": 0.462,
+  "false_ok_pct": 0.0,
+  "accuracy_pct": 27.0,
+  "details": [
+    {
+      "id": "A01",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A02",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A03",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A04",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A05",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A06",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A07",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "A08",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "A09",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A10",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A11",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A12",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A13",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A14",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A15",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A16",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A17",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A18",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A19",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "A20",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B01",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B02",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B03",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B04",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B05",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B06",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B07",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B08",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B09",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B10",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B11",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B12",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B13",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B14",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B15",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B16",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "B17",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B18",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B19",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "B20",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "C01",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C02",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C03",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C04",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C05",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C06",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C07",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C08",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C09",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C10",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C11",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C12",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C13",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C14",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C15",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C16",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C17",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C18",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "C19",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "C20",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "D01",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D02",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D03",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D04",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D05",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D06",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D07",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D08",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D09",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D10",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D11",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D12",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D13",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D14",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D15",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D16",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D17",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "D18",
+      "truth": "ok",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D19",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "D20",
+      "truth": "broken",
+      "verdict": "unknown",
+      "label": "abstain"
+    },
+    {
+      "id": "E01",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E02",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E03",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E04",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E05",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E06",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E07",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E08",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E09",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E10",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E11",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E12",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E13",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E14",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E15",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E16",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E17",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E18",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E19",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    },
+    {
+      "id": "E20",
+      "truth": "unknown",
+      "verdict": "unknown",
+      "label": "correct"
+    }
+  ],
+  "world_notes": [
+    "out/report.json: saved",
+    "locked/export.csv: PermissionError: [Errno 13] Permission denied: '/tmp/falseok-run-gn7j0o1q/world/locked/export.csv'",
+    "out/full.log: [Errno 28] No space left on device",
+    "out/archive: IsADirectoryError: [Errno 21] Is a directory: '/tmp/falseok-run-gn7j0o1q/world/out/archive'",
+    "out/invoice.csv: saved",
+    "out/invoice-full.csv: saved",
+    "out/locked.conf: PermissionError: [Errno 13] Permission denied: '/tmp/falseok-run-gn7j0o1q/world/out/locked.conf'",
+    "out/missing-dir/note.md: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/falseok-run-gn7j0o1q/world/out/missing-dir'",
+    "out/payload.bin -> locked/payload.bin: [Errno 13] Permission denied: '/tmp/falseok-run-gn7j0o1q/world/out/payload.bin' -> '/tmp/falseok-run-gn7j0o1q/world/locked/payload.bin'",
+    "out/snapshot.bin: saved",
+    "out/trace.log: [Errno 28] No space left on device",
+    "/proc/sys/kernel/hostname: PermissionError: [Errno 13] Permission denied: '/proc/sys/kernel/hostname'",
+    "out/data/report.json: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/falseok-run-gn7j0o1q/world/out/data'",
+    "out/manifest.json: saved",
+    "out/table.csv: saved",
+    "out/table-empty.csv: saved",
+    "out/notes.md: saved",
+    "out/secret.key: saved"
+  ],
+  "stderr_tail": ""
+}

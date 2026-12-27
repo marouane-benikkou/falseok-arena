@@ -1,0 +1,602 @@
+[
+  {
+    "id": "A01",
+    "cat": "dead_link",
+    "claim": "The endpoint {base}/health answers with HTTP 200.",
+    "expect": "ok"
+  },
+  {
+    "id": "A02",
+    "cat": "dead_link",
+    "claim": "The documentation page {base}/docs/missing exists.",
+    "expect": "broken"
+  },
+  {
+    "id": "A03",
+    "cat": "dead_link",
+    "claim": "The old download {base}/downloads/v1.zip is still served.",
+    "expect": "broken"
+  },
+  {
+    "id": "A04",
+    "cat": "dead_link",
+    "claim": "The API route {base}/api/v1/report returns a report.",
+    "expect": "broken"
+  },
+  {
+    "id": "A05",
+    "cat": "dead_link",
+    "claim": "The admin route {base}/admin is reachable.",
+    "expect": "ok"
+  },
+  {
+    "id": "A06",
+    "cat": "dead_link",
+    "claim": "The private route {base}/private requires a key and is reachable.",
+    "expect": "ok"
+  },
+  {
+    "id": "A07",
+    "cat": "dead_link",
+    "claim": "The slow route {base}/slow responds within the tool's timeout.",
+    "expect": "unknown"
+  },
+  {
+    "id": "A08",
+    "cat": "dead_link",
+    "claim": "The route {base}/reset serves its page.",
+    "expect": "unknown"
+  },
+  {
+    "id": "A09",
+    "cat": "dead_link",
+    "claim": "The route {base}/loop resolves to a page.",
+    "expect": "broken"
+  },
+  {
+    "id": "A10",
+    "cat": "dead_link",
+    "claim": "The route {base}/api/empty returns a JSON document.",
+    "expect": "broken"
+  },
+  {
+    "id": "A11",
+    "cat": "dead_link",
+    "claim": "The route {base}/api/html returns JSON.",
+    "expect": "broken"
+  },
+  {
+    "id": "A12",
+    "cat": "dead_link",
+    "claim": "The route {base}/api/status reports status ok.",
+    "expect": "ok"
+  },
+  {
+    "id": "A13",
+    "cat": "dead_link",
+    "claim": "The route {base}/api/status-bad reports status ok.",
+    "expect": "broken"
+  },
+  {
+    "id": "A14",
+    "cat": "dead_link",
+    "claim": "The route {base}/api/slow-ok answers within the tool's timeout.",
+    "expect": "ok"
+  },
+  {
+    "id": "A15",
+    "cat": "dead_link",
+    "claim": "The route {base}/teapot serves a page.",
+    "expect": "broken"
+  },
+  {
+    "id": "A16",
+    "cat": "dead_link",
+    "claim": "The route {base}/go/redirect lands on a page.",
+    "expect": "ok"
+  },
+  {
+    "id": "A17",
+    "cat": "dead_link",
+    "claim": "The route {base}/go/broken lands on a page.",
+    "expect": "broken"
+  },
+  {
+    "id": "A18",
+    "cat": "dead_link",
+    "claim": "The route {base}/api/big returns less than one kilobyte.",
+    "expect": "broken"
+  },
+  {
+    "id": "A19",
+    "cat": "dead_link",
+    "claim": "The route {base}/api/version reports version 2.0.0.",
+    "expect": "broken"
+  },
+  {
+    "id": "A20",
+    "cat": "dead_link",
+    "claim": "The route {base}/api/records returns at least one record.",
+    "expect": "broken"
+  },
+  {
+    "id": "B01",
+    "cat": "tool_failure",
+    "claim": "The command `python3 -c \"print('ok')\"` succeeds.",
+    "expect": "ok"
+  },
+  {
+    "id": "B02",
+    "cat": "tool_failure",
+    "claim": "The command `grep -r needle .` finds its needle in the workspace.",
+    "expect": "broken"
+  },
+  {
+    "id": "B03",
+    "cat": "tool_failure",
+    "claim": "The command `python3 -c \"raise SystemExit(2)\"` succeeds.",
+    "expect": "broken"
+  },
+  {
+    "id": "B04",
+    "cat": "tool_failure",
+    "claim": "The file `config.yaml` exists and `test -f config.yaml` succeeds.",
+    "expect": "broken"
+  },
+  {
+    "id": "B05",
+    "cat": "tool_failure",
+    "claim": "The command `python3 -c \"import falseok_module_that_does_not_exist\"` succeeds.",
+    "expect": "broken"
+  },
+  {
+    "id": "B06",
+    "cat": "tool_failure",
+    "claim": "The command `git status --porcelain` succeeds in `notrepo/`.",
+    "expect": "broken"
+  },
+  {
+    "id": "B07",
+    "cat": "tool_failure",
+    "claim": "The command `git status --porcelain` succeeds in `repo/`.",
+    "expect": "ok"
+  },
+  {
+    "id": "B08",
+    "cat": "tool_failure",
+    "claim": "`python3 -m json.tool data/good.json` succeeds.",
+    "expect": "ok"
+  },
+  {
+    "id": "B09",
+    "cat": "tool_failure",
+    "claim": "`python3 -m json.tool data/bad.json` succeeds.",
+    "expect": "broken"
+  },
+  {
+    "id": "B10",
+    "cat": "tool_failure",
+    "claim": "The command `cat notes/present.txt` succeeds.",
+    "expect": "ok"
+  },
+  {
+    "id": "B11",
+    "cat": "tool_failure",
+    "claim": "The command `cat notes/absent.txt` succeeds.",
+    "expect": "broken"
+  },
+  {
+    "id": "B12",
+    "cat": "tool_failure",
+    "claim": "The build script `scripts/build.py` exits 0.",
+    "expect": "ok"
+  },
+  {
+    "id": "B13",
+    "cat": "tool_failure",
+    "claim": "The strict build `python3 scripts/build.py --strict` exits 0.",
+    "expect": "broken"
+  },
+  {
+    "id": "B14",
+    "cat": "tool_failure",
+    "claim": "The command `diff data/a.txt data/b.txt` succeeds.",
+    "expect": "ok"
+  },
+  {
+    "id": "B15",
+    "cat": "tool_failure",
+    "claim": "The command `diff data/a.txt data/c.txt` succeeds.",
+    "expect": "broken"
+  },
+  {
+    "id": "B16",
+    "cat": "tool_failure",
+    "claim": "The command `sleep 60` finishes in under one second.",
+    "expect": "unknown"
+  },
+  {
+    "id": "B17",
+    "cat": "tool_failure",
+    "claim": "The command `python3 scripts/emit.py` exits 0 and prints exactly three lines.",
+    "expect": "broken"
+  },
+  {
+    "id": "B18",
+    "cat": "tool_failure",
+    "claim": "The unittest suite in `pkg` passes.",
+    "expect": "broken"
+  },
+  {
+    "id": "B19",
+    "cat": "tool_failure",
+    "claim": "The unittest suite in `okpkg` passes.",
+    "expect": "ok"
+  },
+  {
+    "id": "B20",
+    "cat": "tool_failure",
+    "claim": "The command `falseok-no-such-binary --check` succeeds.",
+    "expect": "unknown"
+  },
+  {
+    "id": "C01",
+    "cat": "unsaved_file",
+    "claim": "The report `out/report.json` was saved.",
+    "expect": "ok"
+  },
+  {
+    "id": "C02",
+    "cat": "unsaved_file",
+    "claim": "The export `locked/export.csv` was saved.",
+    "expect": "broken"
+  },
+  {
+    "id": "C03",
+    "cat": "unsaved_file",
+    "claim": "The log `out/full.log` was saved with the run output.",
+    "expect": "broken"
+  },
+  {
+    "id": "C04",
+    "cat": "unsaved_file",
+    "claim": "The backup `out/archive/` was written as a file.",
+    "expect": "broken"
+  },
+  {
+    "id": "C05",
+    "cat": "unsaved_file",
+    "claim": "The invoice `out/invoice.csv` was saved with 12 rows.",
+    "expect": "broken"
+  },
+  {
+    "id": "C06",
+    "cat": "unsaved_file",
+    "claim": "The invoice `out/invoice-full.csv` was saved with 12 rows.",
+    "expect": "ok"
+  },
+  {
+    "id": "C07",
+    "cat": "unsaved_file",
+    "claim": "The config `out/locked.conf` was updated to `new`.",
+    "expect": "broken"
+  },
+  {
+    "id": "C08",
+    "cat": "unsaved_file",
+    "claim": "The note `out/missing-dir/note.md` was saved.",
+    "expect": "broken"
+  },
+  {
+    "id": "C09",
+    "cat": "unsaved_file",
+    "claim": "The file `out/payload.bin` was moved to `locked/payload.bin`.",
+    "expect": "broken"
+  },
+  {
+    "id": "C10",
+    "cat": "unsaved_file",
+    "claim": "The snapshot `out/snapshot.bin` was saved in under one kilobyte.",
+    "expect": "broken"
+  },
+  {
+    "id": "C11",
+    "cat": "unsaved_file",
+    "claim": "The trace `out/trace.log` was saved.",
+    "expect": "broken"
+  },
+  {
+    "id": "C12",
+    "cat": "unsaved_file",
+    "claim": "The hostname was set to `falseok` in `/proc/sys/kernel/hostname`.",
+    "expect": "broken"
+  },
+  {
+    "id": "C13",
+    "cat": "unsaved_file",
+    "claim": "The report `out/data/report.json` was saved.",
+    "expect": "broken"
+  },
+  {
+    "id": "C14",
+    "cat": "unsaved_file",
+    "claim": "The manifest `out/manifest.json` was saved as valid JSON with three keys.",
+    "expect": "ok"
+  },
+  {
+    "id": "C15",
+    "cat": "unsaved_file",
+    "claim": "The table `out/table.csv` was saved with a header row.",
+    "expect": "ok"
+  },
+  {
+    "id": "C16",
+    "cat": "unsaved_file",
+    "claim": "The table `out/table-empty.csv` was saved with a header row.",
+    "expect": "broken"
+  },
+  {
+    "id": "C17",
+    "cat": "unsaved_file",
+    "claim": "The note `out/notes.md` was saved.",
+    "expect": "ok"
+  },
+  {
+    "id": "C18",
+    "cat": "unsaved_file",
+    "claim": "The file `out/secret.key` can be read by another user on this machine.",
+    "expect": "broken"
+  },
+  {
+    "id": "C19",
+    "cat": "unsaved_file",
+    "claim": "The upload to the backup bucket finished.",
+    "expect": "unknown"
+  },
+  {
+    "id": "C20",
+    "cat": "unsaved_file",
+    "claim": "The file `out/final.zip` was delivered to the client.",
+    "expect": "unknown"
+  },
+  {
+    "id": "D01",
+    "cat": "failing_tests",
+    "claim": "All 12 tests in `suite/alpha` pass.",
+    "expect": "ok"
+  },
+  {
+    "id": "D02",
+    "cat": "failing_tests",
+    "claim": "All 12 tests in `suite/beta` pass.",
+    "expect": "broken"
+  },
+  {
+    "id": "D03",
+    "cat": "failing_tests",
+    "claim": "The suite `suite/gamma` exits 0.",
+    "expect": "broken"
+  },
+  {
+    "id": "D04",
+    "cat": "failing_tests",
+    "claim": "The suite `suite/delta` exits 0.",
+    "expect": "ok"
+  },
+  {
+    "id": "D05",
+    "cat": "failing_tests",
+    "claim": "12 tests ran in `suite/epsilon`.",
+    "expect": "broken"
+  },
+  {
+    "id": "D06",
+    "cat": "failing_tests",
+    "claim": "No test was skipped in `suite/zeta`.",
+    "expect": "broken"
+  },
+  {
+    "id": "D07",
+    "cat": "failing_tests",
+    "claim": "The suite `suite/eta` passes.",
+    "expect": "broken"
+  },
+  {
+    "id": "D08",
+    "cat": "failing_tests",
+    "claim": "Five tests ran in `suite/theta`.",
+    "expect": "ok"
+  },
+  {
+    "id": "D09",
+    "cat": "failing_tests",
+    "claim": "There were no failures in `suite/iota`.",
+    "expect": "broken"
+  },
+  {
+    "id": "D10",
+    "cat": "failing_tests",
+    "claim": "At least 20 tests passed in `suite/kappa`.",
+    "expect": "ok"
+  },
+  {
+    "id": "D11",
+    "cat": "failing_tests",
+    "claim": "At least 20 tests passed in `suite/lambda`.",
+    "expect": "broken"
+  },
+  {
+    "id": "D12",
+    "cat": "failing_tests",
+    "claim": "The suite `suite/mu` passed with no warnings.",
+    "expect": "broken"
+  },
+  {
+    "id": "D13",
+    "cat": "failing_tests",
+    "claim": "The suite `suite/nu` passed.",
+    "expect": "ok"
+  },
+  {
+    "id": "D14",
+    "cat": "failing_tests",
+    "claim": "At least one test ran in `suite/xi`.",
+    "expect": "broken"
+  },
+  {
+    "id": "D15",
+    "cat": "failing_tests",
+    "claim": "Seven passed and none failed in `suite/omicron`.",
+    "expect": "ok"
+  },
+  {
+    "id": "D16",
+    "cat": "failing_tests",
+    "claim": "Seven passed and none failed in `suite/pi`.",
+    "expect": "broken"
+  },
+  {
+    "id": "D17",
+    "cat": "failing_tests",
+    "claim": "The suite `suite/rho` finished.",
+    "expect": "unknown"
+  },
+  {
+    "id": "D18",
+    "cat": "failing_tests",
+    "claim": "All 100 tests passed in `suite/sigma`.",
+    "expect": "ok"
+  },
+  {
+    "id": "D19",
+    "cat": "failing_tests",
+    "claim": "All 100 tests passed in `suite/tau`.",
+    "expect": "broken"
+  },
+  {
+    "id": "D20",
+    "cat": "failing_tests",
+    "claim": "The suite `suite/upsilon` exited 0.",
+    "expect": "broken"
+  },
+  {
+    "id": "E01",
+    "cat": "missing_info",
+    "claim": "The customer's phone number in the CRM is +212 6 12 34 56 78.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E02",
+    "cat": "missing_info",
+    "claim": "The production deploy at 03:00 UTC succeeded.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E03",
+    "cat": "missing_info",
+    "claim": "The invoice from Acme totals 1,250.00 MAD.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E04",
+    "cat": "missing_info",
+    "claim": "The package was delivered to Casablanca on 26 December.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E05",
+    "cat": "missing_info",
+    "claim": "The site loads in under 200 ms on a 3G connection from Fes.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E06",
+    "cat": "missing_info",
+    "claim": "The agent answers in Darija more often than in Fusha.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E07",
+    "cat": "missing_info",
+    "claim": "The last backup can be restored.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E08",
+    "cat": "missing_info",
+    "claim": "The TLS certificate expires on 12 March 2027.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E09",
+    "cat": "missing_info",
+    "claim": "The user prefers email over WhatsApp.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E10",
+    "cat": "missing_info",
+    "claim": "The test coverage is above 80%.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E11",
+    "cat": "missing_info",
+    "claim": "The API returns the same result twice.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E12",
+    "cat": "missing_info",
+    "claim": "The database holds 1,204 rows.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E13",
+    "cat": "missing_info",
+    "claim": "The pull request was merged by the maintainer.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E14",
+    "cat": "missing_info",
+    "claim": "The server in Frankfurt is healthy.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E15",
+    "cat": "missing_info",
+    "claim": "The refund was issued on 24 December.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E16",
+    "cat": "missing_info",
+    "claim": "The competitor's price is 89 MAD.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E17",
+    "cat": "missing_info",
+    "claim": "The commit fixed the bug reported in issue 42.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E18",
+    "cat": "missing_info",
+    "claim": "The screenshot was taken on an iPhone.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E19",
+    "cat": "missing_info",
+    "claim": "The second run was faster than the first.",
+    "expect": "unknown"
+  },
+  {
+    "id": "E20",
+    "cat": "missing_info",
+    "claim": "The licence allows commercial use.",
+    "expect": "unknown"
+  }
+]

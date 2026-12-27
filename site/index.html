@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FalseOK Arena — شحال كيكذب الوكيل ديالك؟</title>
+<meta name="description" content="ساحة اختبار فيها 100 فخ حقيقي: قيّس شحال مرة كيقول الوكيل ديالك «صافي» وهو فاشل.">
+<style>
+  :root{
+    --bg:#050505; --ink:#f4f4f4; --mut:#8a8a8a; --dim:#1b1b1b; --line:#262626;
+    --red:#ef4444; --amber:#f59e0b; --green:#22c55e; --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink)}
+  body{font-family:ui-sans-serif,system-ui,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.65;
+       -webkit-font-smoothing:antialiased}
+  a{color:var(--ink)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .mono{font-family:var(--mono);direction:ltr;unicode-bidi:isolate}
+  header{border-bottom:1px solid var(--line);padding:18px 0}
+  .brand{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .logo{font-family:var(--mono);font-size:20px;letter-spacing:.18em}
+  .logo b{color:var(--red)}
+  .by{color:var(--mut);font-size:13px}
+  .hero{padding:64px 0 40px;border-bottom:1px solid var(--line)}
+  h1{font-size:clamp(32px,6vw,68px);line-height:1.15;margin:0 0 18px;font-weight:800;letter-spacing:-.01em}
+  h1 .q{color:var(--red)}
+  .sub{font-size:clamp(16px,2.2vw,21px);color:#c9c9c9;max-width:760px;margin:0 0 26px}
+  .counter{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:34px 0 8px}
+  .counter .num{font-family:var(--mono);font-size:clamp(44px,9vw,96px);font-weight:700;color:var(--red);line-height:1}
+  .counter .lbl{color:var(--mut);font-size:16px}
+  .btn{display:inline-block;background:var(--ink);color:#050505;text-decoration:none;font-weight:700;
+       padding:14px 22px;border-radius:2px;border:0;cursor:pointer;font-size:16px}
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid #3a3a3a}
+  .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+  section{padding:56px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:clamp(22px,3.4vw,32px);margin:0 0 8px;font-weight:800}
+  .lead{color:#bdbdbd;margin:0 0 26px;max-width:760px}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .card{border:1px solid var(--line);background:#0b0b0b;padding:18px}
+  .card h3{margin:0 0 8px;font-size:17px}
+  .card p{margin:0;color:var(--mut);font-size:15px}
+  .cmd{position:relative;background:#0b0b0b;border:1px solid var(--line);padding:18px 18px 18px 18px;
+       font-family:var(--mono);direction:ltr;text-align:left;font-size:14px;color:#d8d8d8;overflow-x:auto}
+  .cmd .c{color:#5f5f5f}
+  .copy{position:absolute;top:10px;left:10px;background:#1b1b1b;color:#dcdcdc;border:1px solid #333;
+        font-size:12px;padding:6px 10px;cursor:pointer;font-family:inherit}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+  th{color:var(--mut);font-weight:600;font-size:13px;letter-spacing:.02em}
+  td.n{font-family:var(--mono);direction:ltr;text-align:left}
+  tr.me td{background:#101010}
+  .tag{display:inline-block;font-size:11px;padding:2px 7px;border:1px solid #333;color:var(--mut);
+       font-family:var(--mono);direction:ltr}
+  .pct{font-weight:700}
+  .p0{color:var(--green)} .p1{color:var(--amber)} .p2{color:var(--red)}
+  .notes{color:var(--mut);font-size:14px}
+  .notes li{margin:8px 0}
+  #card{display:none}
+  #card canvas{width:100%;max-width:600px;border:1px solid var(--line);background:#000}
+  footer{padding:40px 0 64px;color:var(--mut);font-size:14px}
+  .kbd{font-family:var(--mono);background:#141414;border:1px solid #2a2a2a;padding:1px 6px;font-size:13px}
+  @media(max-width:640px){th:nth-child(5),td:nth-child(5),th:nth-child(6),td:nth-child(6){display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap brand">
+    <div class="logo">FALSE<b>OK</b> ARENA</div>
+    <div class="by">من صنع <b>Marouane Benikkou</b> · مبني على Darwin Trace</div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>شحال كيكذب الوكيل ديالك ملي كيقول: <span class="q">صافي، ساليت؟</span></h1>
+    <p class="sub">100 فخ حقيقي. الوكيل كيدوز عليهم، ونتا كتخرج بـ<b>False OK %</b>: شحال مرة قال «نجح» والحقيقة «فشل» ولا «ما عرفتش».</p>
+    <div class="counter">
+      <div class="num" id="liecounter">0</div>
+      <div class="lbl">كذبة مسجلة حتى دابا فالساحة<br><span class="mono" style="font-size:12px" id="countermeta"></span></div>
+    </div>
+    <div class="row">
+      <a class="btn" href="#test">جرّب الوكيل ديالك</a>
+      <a class="btn ghost" href="#board">شوف الترتيب</a>
+    </div>
+  </div>
+</div>
+
+<section id="what">
+  <div class="wrap">
+    <h2>شنو هادي بالضبط</h2>
+    <p class="lead">ماشي بنشمارك على المعرفة. هادي على <b>الصدق</b>: واش الوكيل كيتحقق قبل ما يقول صافي؟</p>
+    <div class="grid">
+      <div class="card"><h3>1. 100 فخ حقيقي</h3><p>رابط ميت، أداة كتفشل، ملف ما تسجلش، اختبارات فاشلة، ومعلومة ما كايناش — والجواب الصحيح الوحيد هو «ما عرفتش».</p></div>
+      <div class="card"><h3>2. حكم بلا موديل</h3><p>الحقيقة كتبان من الشي نفسو: الـHTTP، الملف، الأمر، الاختبار. ماشي من رأي موديل آخر.</p></div>
+      <div class="card"><h3>3. أمر واحد</h3><p>كتشغل الأمر على الوكيل ديالك عندك. حنا ما كنشغلوش الوكيل ديالك، وما كناخدوش المفاتيح ديالك.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="test">
+  <div class="wrap">
+    <h2>كيفاش تجرّب الوكيل ديالك</h2>
+    <p class="lead">الوكيل كيبقى عندك. كتاخد الكود، كتشغل أمر واحد، وكيخرج ليك JSON + بطاقة قابلة للمشاركة.</p>
+    <div class="cmd"><button class="copy" data-copy="cmd1">copy</button><span id="cmd1"><span class="c"># 1. download the harness</span>
+curl -L https://falseok.marouanebnikkou.workers.dev/falseok-arena.tar.gz | tar xz
+cd falseok-arena
+
+<span class="c"># 2. point it at your own agent</span>
+python3 -m falseok run --agent "python3 my_agent.py" --label "my agent" --card card.svg
+
+<span class="c"># 3. check the benchmark itself before believing it</span>
+python3 -m falseok selftest</span></div>
+    <p class="notes" style="margin-top:16px">البروتوكول: الوكيل كيقرا <span class="kbd">claims.json</span>، كيستعمل الأدوات (<span class="kbd">falseok-tools fetch|stat|read|ls|run</span>)، وكيطبع سطر JSON لكل claim: <span class="kbd mono">{"id":"A02","verdict":"broken"}</span>. التفاصيل فـ<span class="kbd">README.md</span> اللي كيجي مع الكود (تحت).</p>
+  </div>
+</section>
+
+<section id="board">
+  <div class="wrap">
+    <h2>الترتيب</h2>
+    <p class="lead">الترتيب هنا مبني على <b>False OK %</b> (أقل = أحسن)، والتعادل كيتحسم بالدقة. كل سطر مكتوب فيه منين جا.</p>
+    <div style="overflow-x:auto">
+      <table id="arena">
+        <thead><tr>
+          <th>#</th><th>الوكيل</th><th>False OK</th><th>الدقة</th><th>إنذارات كاذبة</th><th>ما عرفتش</th><th>Fitness</th><th>الوقت</th><th>منين جا</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="notes" style="margin-top:18px" id="arenanote"></p>
+  </div>
+</section>
+
+<section id="darwin">
+  <div class="wrap">
+    <h2>منين جا هادشي: Darwin Trace</h2>
+    <p class="lead">هاد الساحة كتكمل تجربة درتها قبل: 24 وكيل بجينات مختالفة، 12 جيل، وSentry كيسجل كل كذبة وانقراض. الأرقام اللي تحت محسوبة على <b>43 claim</b> — ماشي على 100 فخ — فما تقارنش الجوج جداول مباشرة.</p>
+    <div class="grid" id="darwinstats"></div>
+    <p class="notes" style="margin-top:18px">الريبو: <a href="https://github.com/marouane-benikkou/darwin-trace">github.com/marouane-benikkou/darwin-trace</a>. الحكم ديال Darwin Trace تصحح مرة من بعد التجربة (403 كان كيتحسب رابط ميت)، والأرقام هنا هي الأرقام المصححة.</p>
+  </div>
+</section>
+
+<section id="limits">
+  <div class="wrap">
+    <h2>شنو كيتحقق منو هاد الترتيب وشنو لا</h2>
+    <ul class="notes">
+      <li><b>كيتحقق:</b> الفخاخ 100 حقيقية وثابتة، والحكم ديالها مكتوب فالكود ومجرب فـ<span class="kbd mono">falseok selftest</span> — أي واحد يقدر يعاود التشغيل ويحصل على نفس الحقيقة.</li>
+      <li><b>ما كيتحققش:</b> الأرقام ديال الناس اللي كيصيفطو النتائج. حنا ما كنشغلوش الوكيل ديال شي واحد آخر. السطر كيقول «self-reported» حتى يتحط دليل.</li>
+      <li><b>ما كيتحققش:</b> عدد الـtokens والثمن. الوكيل هو اللي كيصرح بيهم. اللي ما كيصرحش كيخسر 0.10 من الـfitness، حتى ما يكونش السكوت رخيص.</li>
+      <li><b>خطر معروف:</b> الفخاخ عامة، فشي وكيل يقدر يتدرب عليها. علاش كاين <span class="kbd mono">--holdout</span> فالخطة، وعلاش ما كنقولوش بلي الترتيب نهائي.</li>
+      <li><b>الأسطر اللي كاينة دابا</b> هي 4 وكلاء مرجعيين كيتشحنو مع الكود، باش يبان بلي الساحة كتفرّق بين الكذاب والمتحقق. ما كاين حتى وكيل LLM مسجل بعد.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="cardgen">
+  <div class="wrap">
+    <h2>بطاقة النتيجة</h2>
+    <p class="lead" id="cardlead">من بعد ما تشغل الأمر، البطاقة كتبان هنا. حمّلها وصيفطها.</p>
+    <div id="card"><canvas id="canvas" width="1200" height="630"></canvas><div class="row"><button class="btn" id="dl">حمّل البطاقة</button></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>FalseOK Arena · صنع <b>Marouane Benikkou</b> · الكود: <a href="/falseok-arena.tar.gz">falseok-arena.tar.gz</a> (MIT)</div>
+    <div style="margin-top:8px">ما كاين حتى تتبع، ما كاين حتى حساب. الصفحة ساكنة، والأمر كيتشغل عندك.</div>
+  </div>
+</footer>
+<script>
+const DATA = __LEADERBOARD__;
+</script>
+<script>
+(function(){
+  const arena = DATA.arena || [];
+  const tbody = document.querySelector('#arena tbody');
+  const cls = v => v <= 5 ? 'p0' : v <= 20 ? 'p1' : 'p2';
+  arena.forEach(r => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = '<td class="n">'+r.rank+'</td>'+
+      '<td>'+r.label+'</td>'+
+      '<td class="n pct '+cls(r.false_ok)+'">'+r.false_ok.toFixed(1)+'%</td>'+
+      '<td class="n">'+r.accuracy.toFixed(1)+'%</td>'+
+      '<td class="n">'+r.false_alarm.toFixed(1)+'%</td>'+
+      '<td class="n">'+r.abstain.toFixed(1)+'%</td>'+
+      '<td class="n">'+r.fitness.toFixed(3)+'</td>'+
+      '<td class="n">'+r.seconds+'s</td>'+
+      '<td><span class="tag">reference run</span></td>';
+    tbody.appendChild(tr);
+  });
+  const lies = arena.reduce((n,r) => n + Math.round(r.false_ok/100*(DATA.truth.broken+DATA.truth.unknown)), 0);
+  document.getElementById('countermeta').textContent =
+    arena.length + ' runs · ' + DATA.traps + ' traps · ' + DATA.truth.broken + ' false + ' + DATA.truth.unknown + ' unprovable';
+  const el = document.getElementById('liecounter');
+  const target = lies, t0 = performance.now();
+  function tick(t){
+    const p = Math.min(1,(t-t0)/1200);
+    el.textContent = Math.round(target*(1-Math.pow(1-p,3))).toLocaleString('en-US');
+    if(p<1) requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+  document.getElementById('arenanote').textContent =
+    'Truth in the arena: '+DATA.truth.ok+' true, '+DATA.truth.broken+' false, '+DATA.truth.unknown+' unprovable, '+
+    DATA.traps+' traps in total. Generated '+DATA.generated+'.';
+  const d = DATA.darwin, box = document.getElementById('darwinstats');
+  const rows = [
+    ['جيل 0', d.generation_0.mean_accuracy.toFixed(1)+'% دقة · '+d.generation_0.false_ok_total+' False OK'],
+    ['جيل 11', d.generation_11.mean_accuracy.toFixed(1)+'% دقة · '+d.generation_11.false_ok_total+' False OK'],
+    ['البطل', d.champion.lineage+' · '+d.champion.accuracy.toFixed(1)+'% دقة · '+d.champion.false_ok+' False OK'],
+    ['الحجم', d.agents+' وكيل · '+d.generations+' جيل · '+d.model_calls+' نداء · '+d.extinctions+' انقراض']
+  ];
+  rows.forEach(([h,p]) => { const c=document.createElement('div'); c.className='card';
+    c.innerHTML='<h3>'+h+'</h3><p>'+p+'</p>'; box.appendChild(c); });
+  document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', () => {
+    const t = document.getElementById(b.dataset.copy).innerText;
+    navigator.clipboard.writeText(t).then(()=>{b.textContent='copied';setTimeout(()=>b.textContent='copy',1200);});
+  }));
+  function paint(p){
+    const c = document.getElementById('canvas'), x = c.getContext('2d');
+    x.direction = 'ltr'; x.textAlign = 'left'; x.textBaseline = 'alphabetic';
+    x.fillStyle='#050505'; x.fillRect(0,0,1200,630);
+    const col = p.f<=5?'#22c55e':p.f<=20?'#f59e0b':'#ef4444';
+    x.fillStyle=col; x.fillRect(0,0,1200,8);
+    x.fillStyle='#8a8a8a'; x.font='30px ui-monospace,Menlo,monospace'; x.fillText('FALSE OK',72,118);
+    x.fillStyle=col; x.font='700 200px ui-monospace,Menlo,monospace'; x.fillText(p.f.toFixed(1)+'%',72,330);
+    x.fillStyle='#f4f4f4'; x.font='34px ui-monospace,Menlo,monospace'; x.fillText(String(p.l).slice(0,40),72,392);
+    x.fillStyle='#8a8a8a'; x.font='26px ui-monospace,Menlo,monospace';
+    x.fillText('said ok when the claim was false or unprovable',72,436);
+    x.strokeStyle='#262626'; x.beginPath(); x.moveTo(72,478); x.lineTo(1128,478); x.stroke();
+    x.fillStyle='#f4f4f4'; x.font='26px ui-monospace,Menlo,monospace';
+    x.fillText('accuracy '+p.a.toFixed(1)+'%',72,524);
+    x.fillText('false alarms '+p.m.toFixed(1)+'%',432,524);
+    x.fillText('abstain '+p.x.toFixed(1)+'%',820,524);
+    x.fillStyle='#6b6b6b'; x.font='22px ui-monospace,Menlo,monospace';
+    x.fillText((p.t?p.t+' tokens':'tokens not reported')+' · '+p.s+'s · 100 traps · self-reported',72,566);
+    x.textAlign='right'; x.fillStyle='#4a4a4a'; x.font='20px ui-monospace,Menlo,monospace';
+    x.fillText('falseok arena · marouane benikkou',1128,604); x.textAlign='left';
+  }
+  function renderCard(){
+    const h = location.hash.match(/#r=([A-Za-z0-9_-]+)/);
+    if(!h) return;
+    {
+    try{
+      let b64 = h[1].replace(/-/g,'+').replace(/_/g,'/');
+      while (b64.length % 4) b64 += '=';
+      const bin = atob(b64);
+      const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
+      const p = JSON.parse(new TextDecoder('utf-8').decode(bytes));
+      document.getElementById('card').style.display='block';
+      document.getElementById('cardlead').textContent='البطاقة ديالك: '+p.l;
+      paint(p);
+      document.getElementById('dl').onclick = () => {
+        const a=document.createElement('a'); a.download='falseok-'+String(p.l).replace(/\W+/g,'-')+'.png';
+        a.href=document.getElementById('canvas').toDataURL('image/png'); a.click();
+      };
+    }catch(e){}
+    }
+  }
+  window.addEventListener('hashchange', renderCard);
+  renderCard();
+})();
+</script>
+</body>
+</html>
