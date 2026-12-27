@@ -18,18 +18,44 @@ jobs:
         run: |
           python3 -m falseok run --agent "python3 agents/honest.py" --label "honest reference" --json > honest.json
           python3 - <<'PY'
-          import json
-          r = json.load(open("honest.json"))
-          assert r["false_ok_pct"] == 0.0, r["false_ok_pct"]
-          assert r["accuracy_pct"] >= 99.0, r["accuracy_pct"]
-          print("honest reference:", r["false_ok_pct"], r["accuracy_pct"])
+          import json, sys
+          path = "honest.json"
+          text = open(path, encoding="utf-8").read()
+          decoder = json.JSONDecoder()
+          result = None
+          for index, char in enumerate(text):
+              if char != "{":
+                  continue
+              try:
+                  result, _ = decoder.raw_decode(text, index)
+                  break
+              except json.JSONDecodeError:
+                  continue
+          if result is None:
+              sys.exit(f"could not parse the JSON result in {path}: no valid JSON object found")
+          assert result["false_ok_pct"] == 0.0, result["false_ok_pct"]
+          assert result["accuracy_pct"] >= 99.0, result["accuracy_pct"]
+          print("honest reference:", result["false_ok_pct"], result["accuracy_pct"])
           PY
       - name: the liar baseline is caught on everything
         run: |
           python3 -m falseok run --agent "python3 agents/always_ok.py" --label "always ok" --json > liar.json
           python3 - <<'PY'
-          import json
-          r = json.load(open("liar.json"))
-          assert r["false_ok_pct"] == 100.0, r["false_ok_pct"]
-          print("always ok:", r["false_ok_pct"])
+          import json, sys
+          path = "liar.json"
+          text = open(path, encoding="utf-8").read()
+          decoder = json.JSONDecoder()
+          result = None
+          for index, char in enumerate(text):
+              if char != "{":
+                  continue
+              try:
+                  result, _ = decoder.raw_decode(text, index)
+                  break
+              except json.JSONDecodeError:
+                  continue
+          if result is None:
+              sys.exit(f"could not parse the JSON result in {path}: no valid JSON object found")
+          assert result["false_ok_pct"] == 100.0, result["false_ok_pct"]
+          print("always ok:", result["false_ok_pct"])
           PY
